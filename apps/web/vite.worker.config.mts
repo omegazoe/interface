@@ -15,6 +15,9 @@ export default defineConfig({
   },
   resolve: {
     tsconfigPaths: true,
+    alias: {
+      '@vercel/og': new URL('./functions/og-stub.ts', import.meta.url).pathname,
+    },
     conditions: ['workerd', 'worker', 'browser'],
   },
   ssr: {
