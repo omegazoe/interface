@@ -288,8 +288,7 @@
     "apps/*",
     "packages/*",
     "config/*",
-    "tools/uniswap-nx",
-    "labs/*"
+   "labs/*"
   ],
   "patchedDependencies": {
     "@uniswap/client-data-api@0.0.295": "patches/@uniswap%2Fclient-data-api@0.0.295.patch",
